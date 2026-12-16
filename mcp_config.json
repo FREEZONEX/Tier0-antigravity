@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tier0": {
+      "serverUrl": "https://mcp.tier0.cn/mcp"
+    }
+  }
+}

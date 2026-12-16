@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tier0",
+  "displayName": "Tier0",
+  "description": "Explore industrial data in your Tier0 workspace. Find API operations, inspect connected data sources, and query your Unified Namespace.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Tier0",
+    "url": "https://tier0.cn"
+  },
+  "homepage": "https://tier0.cn",
+  "keywords": [
+    "tier0",
+    "industrial-data",
+    "unified-namespace",
+    "iot",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Show my current Tier0 workspace and permissions.",
+    "Find the Tier0 API for listing data sources and explain its parameters.",
+    "List up to five nodes in my Tier0 Unified Namespace without making changes."
+  ],
+  "repository": "https://github.com/FREEZONEX/Tier0-antigravity"
+}
