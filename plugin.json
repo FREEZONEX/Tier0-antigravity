@@ -2,14 +2,14 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tier0",
   "displayName": "Tier0",
-  "description": "Explore industrial data in your Tier0 workspace. Find API operations, inspect connected data sources, and query your Unified Namespace.",
-  "version": "0.1.0",
+  "description": "Explore industrial data in your Tier0 Cloud (Global) workspace. Find API operations, inspect connected data sources, and query your Unified Namespace.",
+  "version": "0.1.1",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Tier0",
-    "url": "https://tier0.cn"
+    "url": "https://tier0.app"
   },
-  "homepage": "https://tier0.cn",
+  "homepage": "https://tier0.app",
   "keywords": [
     "tier0",
     "industrial-data",
