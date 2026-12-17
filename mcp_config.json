@@ -1,7 +1,7 @@
 {
   "mcpServers": {
-    "tier0": {
-      "serverUrl": "https://mcp.tier0.cn/mcp"
+    "tier0-global": {
+      "serverUrl": "https://mcp.tier0.app/mcp"
     }
   }
 }
